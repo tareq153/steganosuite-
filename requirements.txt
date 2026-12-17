@@ -1,0 +1,14 @@
+# Gradio – Web GUI Framework (v6+ matches demo.launch css/theme/js in app.py)
+gradio>=6.0.0
+
+# pypdf – PDF Parsing & Metadata Steganography
+pypdf>=5.0.0
+
+# cryptography – Modern AES-256-CBC Encryption Engine
+cryptography>=42.0.0
+
+# Pillow – Image Processing (LSB, PVD, DCT, DWT cover/stego I/O)
+Pillow>=10.4.0
+
+# numpy – Pixel Matrix Math & Transforms (DCT / DWT / MSE / PSNR)
+numpy>=1.26.0
